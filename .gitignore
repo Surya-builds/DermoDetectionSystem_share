@@ -1,0 +1,61 @@
+# ==============================================================================
+# Git Ignore Configuration - Dermo Detection System
+# ==============================================================================
+
+# Node dependencies and build outputs
+node_modules/
+dist/
+dist-ssr/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python environments and bytecode
+.venv/
+ml/.venv/
+env/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# OS and Editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment configurations (Never commit secrets)
+.env
+*.env
+backend/.env
+*.env.local
+*.env.*.local
+!.env.example
+!backend/.env.example
+
+# Runtime databases, uploads, and logs
+backend/dermo.db
+backend/uploads/
+*.log
+logs/
+
+# Machine Learning Large Datasets & Heavy Artifacts
+ml/data/
+ml/data/*
+ml/artifacts_smoke_backup/
+ml/artifacts_v1_backup/
+ml/artifacts_rf/
+ml/exp_*/
+exp_*/
+ml/embeddings/
+*.npz
+*.joblib

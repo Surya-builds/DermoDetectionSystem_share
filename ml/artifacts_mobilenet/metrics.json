@@ -1,0 +1,159 @@
+{
+  "split": "test",
+  "sample_count": 1502,
+  "overall_accuracy": 0.6491,
+  "balanced_accuracy": 0.6455,
+  "macro_roc_auc": 0.9073,
+  "melanoma_clinical_metrics": {
+    "melanoma_sensitivity_recall": 0.4611,
+    "melanoma_precision": 0.3392,
+    "melanoma_f1": 0.3909,
+    "melanoma_support": 167
+  },
+  "grouped_malignancy_screening": {
+    "high_risk_classes": [
+      "bcc",
+      "mel",
+      "akiec"
+    ],
+    "benign_classes": [
+      "bkl",
+      "df",
+      "vasc",
+      "nv"
+    ],
+    "malignant_pre_malignant_sensitivity": 0.7828,
+    "benign_group_specificity": 0.8003,
+    "malignant_cases_in_test": 290,
+    "benign_cases_in_test": 1212
+  },
+  "calibration": {
+    "expected_calibration_error_uncalibrated": 0.13682,
+    "expected_calibration_error_calibrated": 0.03475
+  },
+  "per_class_metrics": {
+    "akiec": {
+      "name": "Actinic Keratoses and Intraepithelial Carcinoma (Pre-malignant)",
+      "precision": 0.2993,
+      "recall": 0.7885,
+      "f1_score": 0.4339,
+      "support": 52
+    },
+    "bcc": {
+      "name": "Basal Cell Carcinoma (Malignant)",
+      "precision": 0.4762,
+      "recall": 0.7042,
+      "f1_score": 0.5682,
+      "support": 71
+    },
+    "bkl": {
+      "name": "Benign Keratosis-like Lesions (Benign)",
+      "precision": 0.4183,
+      "recall": 0.521,
+      "f1_score": 0.464,
+      "support": 167
+    },
+    "df": {
+      "name": "Dermatofibroma (Benign)",
+      "precision": 0.1698,
+      "recall": 0.45,
+      "f1_score": 0.2466,
+      "support": 20
+    },
+    "mel": {
+      "name": "Melanoma (Malignant)",
+      "precision": 0.3392,
+      "recall": 0.4611,
+      "f1_score": 0.3909,
+      "support": 167
+    },
+    "nv": {
+      "name": "Melanocytic Nevi (Benign)",
+      "precision": 0.9415,
+      "recall": 0.6892,
+      "f1_score": 0.7959,
+      "support": 1004
+    },
+    "vasc": {
+      "name": "Vascular Lesions (Benign)",
+      "precision": 0.5135,
+      "recall": 0.9048,
+      "f1_score": 0.6552,
+      "support": 21
+    }
+  },
+  "roc_auc_one_vs_rest": {
+    "akiec": 0.9494,
+    "bcc": 0.9555,
+    "bkl": 0.8363,
+    "df": 0.8892,
+    "mel": 0.8193,
+    "nv": 0.905,
+    "vasc": 0.9964
+  },
+  "confusion_matrix": [
+    [
+      41,
+      3,
+      2,
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      14,
+      50,
+      4,
+      2,
+      1,
+      0,
+      0
+    ],
+    [
+      28,
+      15,
+      87,
+      5,
+      15,
+      16,
+      1
+    ],
+    [
+      4,
+      3,
+      1,
+      9,
+      1,
+      1,
+      1
+    ],
+    [
+      30,
+      5,
+      21,
+      9,
+      77,
+      24,
+      1
+    ],
+    [
+      20,
+      29,
+      93,
+      28,
+      127,
+      692,
+      15
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      19
+    ]
+  ]
+}

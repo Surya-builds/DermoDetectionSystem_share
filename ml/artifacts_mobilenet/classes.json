@@ -1,0 +1,29 @@
+{
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "class_to_idx": {
+    "akiec": 0,
+    "bcc": 1,
+    "bkl": 2,
+    "df": 3,
+    "mel": 4,
+    "nv": 5,
+    "vasc": 6
+  },
+  "descriptions": {
+    "akiec": "Actinic Keratoses and Intraepithelial Carcinoma (Pre-malignant)",
+    "bcc": "Basal Cell Carcinoma (Malignant)",
+    "bkl": "Benign Keratosis-like Lesions (Benign)",
+    "df": "Dermatofibroma (Benign)",
+    "mel": "Melanoma (Malignant)",
+    "nv": "Melanocytic Nevi (Benign)",
+    "vasc": "Vascular Lesions (Benign)"
+  }
+}
